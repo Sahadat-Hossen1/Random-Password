@@ -1,11 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
     <title>Genareat random password</title>
-</head>
-<body>
-    
-</body>
+  </head>
+  <body>
+    <div
+      class="w-96 mx-auto mt-16 shadow-2xl bg-blue-200 py-4 rounded-3xl text-center"
+    >
+      <h1 class="text-2xl text-gray-800 pb-4">Random Password Genareat App</h1>
+      <div
+        class="flex w-80 mx-auto border justify-between p-4 rounded-2xl mb-3"
+      >
+        <input
+          type="text"
+          id="inputbox"
+          placeholder="click the below button"
+          class="focus:none focus:outline-none"
+        />
+        <button
+          id="copy"
+          class="text-xl hover:text-orange-500 transition-all delay-300 hover:scale-125"
+          onclick="handelCopy()"
+        >
+          copy text
+        </button>
+      </div>
+      <button
+        id="genaret"
+        class="px-4 py-2 bg-white text-orange-500 transition-all delay-300 hover:bg-orange-300 hover:text-blue-200 text-lg rounded-2xl"
+        onclick="handelGenaret()"
+      >
+        Genareat Password
+      </button>
+
+    </div>
+    <script src="./index.js"></script>
+  </body>
 </html>
